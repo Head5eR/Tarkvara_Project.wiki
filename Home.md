@@ -1,5 +1,7 @@
 Welcome to the Tarkvara_Project wiki!
 
+[Presentation](https://docs.google.com/presentation/d/11rlGDsB95VSjekP_iy_qUqfkZ6jSLHG8K-Z2Ljyn47E/edit?usp=sharing)
+
 # 1.iteratsioon 
 
 ## Kaarti random-generaator (done)
