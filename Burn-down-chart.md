@@ -1,0 +1,1 @@
+![our chart](https://github.com/Head5eR/Tarkvara_Project/blob/master/screenshots/burn%20down%20chart.png)
