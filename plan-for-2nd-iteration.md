@@ -1,4 +1,4 @@
-# Ambush-system:
+# Ambush-system: (Denis)
 Every turn on the map there is a chance of being attacked by random Monster.
 
 Chance is calculated by the next formula:
@@ -14,7 +14,7 @@ Distance of 1/3 of labyrinth length -> Only monsters with Modifiers Weak, Medium
 Distance 2/3 -> Monsters with Modifiers Medium, Strong, Dangerous are generated
 Distance 3/3 -> Monsters with Modifiers Strong, Dangerous, Deadly are generated
 
-# Fight-system:
+# Fight-system: (Gleb)
 Fight with Monster is 1v1
 Turn is:
 1) Player can choose which part of Monster's body he wants to hit (Attack)
@@ -28,7 +28,7 @@ Turn is:
 5) Monster chooses randomly (pseudo-randomly later) which part he wants to protect
 6) Calculate results of a turn
 
-# Loot-system
+# Loot-system (Robert)
 XML file with existing items of certain types (Headgear, Gloves, Bodyarmor etc...)
 so xml looks like:
 
