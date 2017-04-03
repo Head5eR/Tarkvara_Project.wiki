@@ -53,3 +53,6 @@ Stats:
 
 
 # Static mobs with loot in Deadends
+Need to improve random generator to save all deadends' locations.
+Then we can put static mobs, which can be attacked and defeated to get their rare loot.
+Static mobs are seen on the map.
