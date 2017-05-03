@@ -6,6 +6,7 @@
 * Stop
 ...
 * More 
+  - Front end and GUI
   - Code optimization
 * Less
-  - Sleep
+  - Less back end and mechanics
