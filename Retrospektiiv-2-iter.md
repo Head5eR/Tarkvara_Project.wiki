@@ -1,11 +1,11 @@
 * Keep
-- Writing tests
-- Motivation
+  - Writing tests
+  - Motivation
 * Start
-- Doing iteration
+  - Doing iteration
 * Stop
 ...
 * More 
-Code optimization
+  - Code optimization
 * Less
-Sleep
+  - Sleep
