@@ -1,3 +1,4 @@
+By priority:
 * Main menu screen
 * Save option
 * Lightsystem aka rendering mechanism
