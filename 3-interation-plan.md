@@ -1,9 +1,32 @@
-By priority:
+# By priority:
 * Main menu screen
 * Save option
+* Overall statistics (killed mobs, steps made)
 * Lightsystem aka rendering mechanism
 * Static mobs in deadends + final boss
 
-If time left:
+## If time left:
 * Inventory rework, mouse interaction, more graphics
 * Equipment window, mouse interaction, more graphics
+
+# Main menu screen
+  new game -> choose map size (custom is an option too) -> game starts
+  load game -> choose existing save file
+  exit
+# Save option
+  press Ctrl+S or ESC -> save game
+  need to save all the needed conditions like generated map, 
+  character position, character stats, inventory, equipped items
+  Possible format: json
+# Overall statistics
+  need to add maze-level kill counter, overall kill counter, maze-level steps made, overall steps made
+# Lightsystem
+  rendering algorithm which checks tiles around the player to identify visible and hidden tiles
+# Static mobs in deadends
+  need to add deadends array to map generator (each deadend is 2 tiles long)
+  in some deadends we put randomly generated monsters -> 
+    probably marker for renderer to display monster-sprite on that tile
+  final boss is also static monster, but special kind, which we need to describe
+
+
+
