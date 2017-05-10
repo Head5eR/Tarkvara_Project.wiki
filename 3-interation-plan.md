@@ -3,6 +3,7 @@
 * Save option
 * Overall statistics (killed mobs, steps made)
 * Lightsystem aka rendering mechanism
+* Healing potion as item
 * Static mobs in deadends + final boss
 
 ## If time left:
@@ -27,6 +28,10 @@
   in some deadends we put randomly generated monsters -> 
     probably marker for renderer to display monster-sprite on that tile
   final boss is also static monster, but special kind, which we need to describe
+# Healing potion
+  not equippabe item which drops from any monster with 50% chance, restores 30% of maximum HP
+  need to add button and label into the battle-window, so that it is possible to see 
+  how many healing potions are left. You can also use them in the battle by clicking button.
 
 
 
