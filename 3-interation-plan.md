@@ -1,6 +1,6 @@
 # By priority:
-* Main menu screen
-* Save option
+* Main menu screen (half-way done)
+* Save option (currently working on)
 * Overall statistics (killed mobs, steps made)
 * Lightsystem + optimized rendering mechanism (done)
 * Healing potion as item
