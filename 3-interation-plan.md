@@ -2,7 +2,7 @@
 * Main menu screen
 * Save option
 * Overall statistics (killed mobs, steps made)
-* Lightsystem aka rendering mechanism
+* Lightsystem + optimized rendering mechanism (done)
 * Healing potion as item
 * Static mobs in deadends + final boss
 
