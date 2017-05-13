@@ -1,10 +1,10 @@
 # By priority:
 * Main menu screen (done)
 * Save option (done)
-* Overall statistics (killed mobs, steps made)
+* Overall statistics (almost done, graphical part left)
 * Lightsystem + optimized rendering mechanism (done)
-* Healing potion as item
-* Static mobs in deadends + final boss (currently deadends are saved, need to randomly put monsters in them)
+* Healing potions (done)
+* Static mobs in deadends + final boss (almost done, fight even triggers and boss implementation left)
 
 ## If time left:
 * Inventory rework, mouse interaction, more graphics
