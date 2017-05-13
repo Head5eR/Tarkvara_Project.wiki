@@ -5,6 +5,8 @@
 * Lightsystem + optimized rendering mechanism (done)
 * Healing potions (done)
 * Static mobs in deadends + final boss (almost done, fight even triggers and boss implementation left)
+* Back buttons in New Game submenu and Load game submenu
+* "Are u sure" dialog for Exit game button in main menu
 
 ## If time left:
 * Inventory rework, mouse interaction, more graphics
