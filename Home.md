@@ -1,7 +1,6 @@
 Welcome to the Tarkvara_Project wiki!
 
-Currently working on: 
-    * Ambush system (Gleb)
+Too lazy to update changelog manually, go check commits history :)
 
 ### 07.03.2017 Added:
     * monster textures
