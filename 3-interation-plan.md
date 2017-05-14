@@ -1,9 +1,10 @@
 # By priority:
 * Main menu screen (done)
 * Save option (done)
-* Overall statistics (almost done, graphical part left)
+* Overall statistics (done)
 * Lightsystem + optimized rendering mechanism (done)
 * Healing potions (done)
+
 * Static mobs in deadends + final boss (almost done, fight event triggers and boss implementation are left)
 
 ## If time left:
