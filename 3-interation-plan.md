@@ -5,7 +5,7 @@
 * Lightsystem + optimized rendering mechanism (done)
 * Healing potions (done)
 
-* Static mobs in deadends + final boss (almost done, fight event triggers and boss implementation are left)
+* Static mobs in deadends + final boss (almost done, boss implementation are left)
 
 ## If time left:
 * Inventory rework, mouse interaction, more graphics
