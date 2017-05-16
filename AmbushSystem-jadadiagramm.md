@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Head5eR/Tarkvara_Project/master/screenshots/Ambush%20jada.PNG)
