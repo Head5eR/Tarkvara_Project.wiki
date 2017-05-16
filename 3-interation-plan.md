@@ -4,12 +4,11 @@
 * Overall statistics (done)
 * Lightsystem + optimized rendering mechanism (done)
 * Healing potions (done)
-
-* Static mobs in deadends + final boss (almost done, boss implementation has left)
+* Static mobs in deadends + final boss (done)
 
 ## If time left:
-* Inventory rework, mouse interaction, more graphics
-* Equipment window, mouse interaction, more graphics
+* Inventory rework, mouse interaction, more graphics (done)
+* Equipment window, mouse interaction, more graphics (done)
 
 # Main menu screen
  *  new game -> choose map size (custom is an option too) -> game starts
